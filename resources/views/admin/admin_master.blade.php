@@ -50,7 +50,7 @@
             <!-- Start Page Content here -->
             <!-- ============================================================== -->
             <div class="page-content">
-                @yeild('admin')
+                @yield('admin')
 
                 <!-- Footer Start -->
                 @include('admin.body.footer')

@@ -5,13 +5,13 @@
                         <!-- Brand Logo -->
                         <a href="index.html" class="logo">
                             <span class="logo-light">
-                                <span class="logo-lg"><img src="assets/images/logo.png" alt="logo"></span>
-                                <span class="logo-sm"><img src="assets/images/logo-sm.png" alt="small logo"></span>
+                                <span class="logo-lg"><img src="{{asset('backend/assets/images/logo.png')}}" alt="logo"></span>
+                                <span class="logo-sm"><img src="{{asset('backend/assets/images/logo-sm.png')}}" alt="small logo"></span>
                             </span>
 
                             <span class="logo-dark">
-                                <span class="logo-lg"><img src="assets/images/logo-dark.png" alt="dark logo"></span>
-                                <span class="logo-sm"><img src="assets/images/logo-sm.png" alt="small logo"></span>
+                                <span class="logo-lg"><img src="{{asset('backend/assets/images/logo-dark.png')}}" alt="dark logo"></span>
+                                <span class="logo-sm"><img src="{{asset('backend/assets/images/logo-sm.png')}}" alt="small logo"></span>
                             </span>
                         </a>
 
@@ -60,44 +60,44 @@
                             <div class="dropdown">
                                 <button class="topbar-link" data-bs-toggle="dropdown" data-bs-offset="0,25" type="button"
                                     aria-haspopup="false" aria-expanded="false">
-                                    <img src="assets/images/flags/us.svg" alt="user-image" class="w-100 rounded" height="18"
+                                    <img src="{{asset('backend/assets/images/flags/us.svg')}}" alt="user-image" class="w-100 rounded" height="18"
                                         id="selected-language-image">
                                 </button>
 
                                 <div class="dropdown-menu dropdown-menu-end">
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="en">
-                                        <img src="assets/images/flags/us.svg" alt="user-image" class="me-1 rounded" height="18"
+                                        <img src="{{asset('backend/assets/images/flags/us.svg')}}" alt="user-image" class="me-1 rounded" height="18"
                                             data-translator-image> <span class="align-middle">English</span>
                                     </a>
 
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="hi">
-                                        <img src="assets/images/flags/in.svg" alt="user-image" class="me-1 rounded" height="18"
+                                        <img src="{{asset('backend/assets/images/flags/in.svg')}}" alt="user-image" class="me-1 rounded" height="18"
                                             data-translator-image> <span class="align-middle">Hindi</span>
                                     </a>
 
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item">
-                                        <img src="assets/images/flags/de.svg" alt="user-image" class="me-1 rounded" height="18">
+                                        <img src="{{asset('backend/assets/images/flags/de.svg')}}" alt="user-image" class="me-1 rounded" height="18">
                                         <span class="align-middle">German</span>
                                     </a>
 
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item">
-                                        <img src="assets/images/flags/it.svg" alt="user-image" class="me-1 rounded" height="18">
+                                        <img src="{{asset('backend/assets/images/flags/it.svg')}}" alt="user-image" class="me-1 rounded" height="18">
                                         <span class="align-middle">Italian</span>
                                     </a>
 
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item">
-                                        <img src="assets/images/flags/es.svg" alt="user-image" class="me-1 rounded" height="18">
+                                        <img src="{{asset('backend/assets/images/flags/es.svg')}}" alt="user-image" class="me-1 rounded" height="18">
                                         <span class="align-middle">Spanish</span>
                                     </a>
 
                                     <!-- item-->
                                     <a href="javascript:void(0);" class="dropdown-item">
-                                        <img src="assets/images/flags/ru.svg" alt="user-image" class="me-1 rounded" height="18">
+                                        <img src="{{asset('backend/assets/images/flags/ru.svg')}}" alt="user-image" class="me-1 rounded" height="18">
                                         <span class="align-middle">Russian</span>
                                     </a>
 
@@ -367,7 +367,7 @@
                             <div class="dropdown">
                                 <a class="topbar-link dropdown-toggle drop-arrow-none px-2" data-bs-toggle="dropdown"
                                     data-bs-offset="0,19" type="button" aria-haspopup="false" aria-expanded="false">
-                                    <img src="assets/images/users/avatar-1.jpg" width="32" class="rounded-circle me-lg-2 d-flex"
+                                    <img src="{{asset('backend/assets/images/users/avatar-1.jpg')}}" width="32" class="rounded-circle me-lg-2 d-flex"
                                         alt="user-image">
                                     <span class="d-lg-flex flex-column gap-1 d-none">
                                         <h5 class="my-0">Tom Werner</h5>
