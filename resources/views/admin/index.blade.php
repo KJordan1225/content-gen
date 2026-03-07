@@ -256,72 +256,7 @@
                         
                     </div> <!-- end row-->
 
-                    <div class="row row-cols-xxl-5 row-cols-md-2 row-cols-1">
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body d-flex align-items-center gap-2">
-                                    <img src="assets/images/users/avatar-7.jpg" alt="team-member-image" class="me-1 avatar-xl img-thumbnail rounded-circle">
-                                    <div>
-                                        <h5>John Smith</h5>
-                                        <p class="text-muted">Project Manager</p>
-                                        <p class="m-0 fs-14">80+ Feedbacks <a href="#!" class="link-reset fw-medium"><i class="ti ti-arrow-right"></i></a></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body d-flex align-items-center gap-2">
-                                    <img src="assets/images/users/avatar-4.jpg" alt="team-member-image" class="me-1 avatar-xl img-thumbnail rounded-circle">
-                                    <div>
-                                        <h5>Jane Doe</h5>
-                                        <p class="text-muted">UI/UX Designer</p>
-                                        <p class="m-0 fs-14">90+ Feedbacks <a href="#!" class="link-reset fw-medium"><i class="ti ti-arrow-right"></i></a></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body d-flex align-items-center gap-2">
-                                    <img src="assets/images/users/avatar-5.jpg" alt="team-member-image" class="me-1 avatar-xl img-thumbnail rounded-circle">
-                                    <div>
-                                        <h5>Emily Brown</h5>
-                                        <p class="text-muted">Software Engineer</p>
-                                        <p class="m-0 fs-14">100+ Feedbacks <a href="#!" class="link-reset fw-medium"><i class="ti ti-arrow-right"></i></a></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body d-flex align-items-center gap-2">
-                                    <img src="assets/images/users/avatar-6.jpg" alt="team-member-image" class="me-1 avatar-xl img-thumbnail rounded-circle">
-                                    <div>
-                                        <h5>Mark Wilson</h5>
-                                        <p class="text-muted">Marketing Specialist</p>
-                                        <p class="m-0 fs-14">70+ Feedbacks <a href="#!" class="link-reset fw-medium"><i class="ti ti-arrow-right"></i></a></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body d-flex align-items-center gap-2">
-                                    <img src="assets/images/users/avatar-3.jpg" alt="team-member-image" class="me-1 avatar-xl img-thumbnail rounded-circle">
-                                    <div>
-                                        <h5>Sara Johnson</h5>
-                                        <p class="text-muted">Data Analyst</p>
-                                        <p class="m-0 fs-14">50+ Feedbacks <a href="#!" class="link-reset fw-medium"><i class="ti ti-arrow-right"></i></a></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div> <!-- end row-->
+                    
 
                     <div class="row">
                         <div class="col-xxl-6">
