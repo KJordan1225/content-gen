@@ -40,9 +40,9 @@
                         </li>
 
                         <li class="side-nav-item">
-                            <a href="apps-chat.html" class="side-nav-link">
+                            <a href="{{route('generate.main')}}" class="side-nav-link">
                                 <span class="menu-icon"><i class="ti ti-message"></i></span>
-                                <span class="menu-text"> Chat </span>
+                                <span class="menu-text"> Generate Content </span>
                             </a>
                         </li>
 

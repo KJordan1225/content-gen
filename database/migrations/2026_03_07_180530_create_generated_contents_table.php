@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('generated_contents', function (Blueprint $table) {
             $table->id();
+            $table->json('input');
+            $table->text('output');
+            $table->unsignedInteger('word_count');
             $table->timestamps();
         });
     }
