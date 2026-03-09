@@ -16,7 +16,13 @@ Route::get('/dashboard', function () {
 Route::get('/admin/logout', [AdminController::class, 'AdminLogout'])->name('admin.logout');
 
 //// Generated Content Route
-Route::get('/generate/main', [ContentController::class,'GenerateContentMain'])->name ( 'generate.main');
+Route::get('/generate/main', [ContentController::class,'GenerateContentMain'])->name('generate.main');
+Route::get('/add/content', [ContentController::class, 'AddContent'])->name('add.content');
+
+Route::controller(ContentController::class)->group (function() {
+    Route::post('/content/generate', 'generateContentNew' );
+
+});
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');

@@ -13,7 +13,7 @@
                     </div>
                 </div>
 
-                <a href="apps-invoice-create.html" class="btn btn-primary"><i
+                <a href="{{route('add.content')}}" class="btn btn-primary"><i
                     class="ti ti-plus me-1"></i>Add Content</a>
             </div>
 
